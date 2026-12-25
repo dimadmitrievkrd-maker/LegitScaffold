@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "legitscaffold",
+  "version": "${version}",
+  "name": "LegitScaffold",
+  "description": "Bedrock-inspired manual building assistance for Minecraft Java.",
+  "authors": ["LegitScaffold"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.legitscaffold.LegitScaffoldClient"] },
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
